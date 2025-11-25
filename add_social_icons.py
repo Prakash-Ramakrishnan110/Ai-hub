@@ -2,6 +2,7 @@
 Script to safely add social media icons to the footer
 """
 
+import utils.session
 def add_social_icons_to_footer(filename):
     """Add social media icons to a single HTML file"""
     try:
